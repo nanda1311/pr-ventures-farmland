@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Growstate – Find a Home That Feels Right</title>
+<title>Navavana | 9 Lakeside Villa Plots at Thondebhavi, Gowribidanur — PR Ventures</title>
+<meta name="description" content="Navavana by PR Ventures: nine private villa plots from 6,092 sq ft on 1.8 acres at Thondebhavi, Gowribidanur. A secluded tropical forest setting beside a lake.">
 <link rel="stylesheet" href="style.css">
-
+<link rel="stylesheet" href="butterfly.css">
 </head>
+
 <body>
 
 <svg width="0" height="0" style="position:absolute"><defs>
@@ -16,14 +18,21 @@
 
 <header class="nav">
   <div class="container nav-in">
-    <a href="#" class="logo"><svg class="logo-i" width="69" height="47"><use href="#logo"/></svg><span>Growstate</span></a>
+    <a href="index.html" class="logo"><svg class="logo-i" width="69" height="47"><use href="#logo"/></svg><span class="logo-copy"><span class="logo-name">NAVAVANA</span><small>A PR Ventures Development</small></span></a>
     <nav class="links" id="links">
-      <a href="#" aria-current="page">Home</a>
-      <a href="about.html">About</a>
-      <a href="property.html">Ventures</a>
-      <a href="contact.html">Contact</a>
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="about.html">About Us</a>
+      <details class="nav-dropdown">
+        <summary>Projects</summary>
+        <div class="nav-dropdown-menu">
+          <a href="dyuloka.html">Dyuloka</a>
+          <a href="life-at-navavana.html">Navavana</a>
+        </div>
+      </details>
+      <a href="blogs.html">Blogs</a>
+      <a href="contact.html">Contact Us</a>
     </nav>
-    <a href="contact.html" class="btn btn-navy">Book a Visit</a>
+    <a href="contact.html#visit" class="btn btn-navy">Book a Visit</a>
     <button class="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
   </div>
 </header>
@@ -31,30 +40,30 @@
 <section class="hero">
   <div class="container hero-grid">
     <div class="hero-text">
-      <span class="eyebrow">Real Estate Agency</span>
-      <h1>Find a Home<br>That Feels<br>Right</h1>
-      <p>We believe in matching people with homes that fit not just a budget, but the way they actually live — every listing is walked, measured, and vetted by us first.</p>
-      <a href="#listings" class="btn btn-gold">Browse Listings</a>
+      <span class="eyebrow">A PR Ventures Development</span>
+      <h1>Nine Villas.<br>One Forest.<br>A Lake Beside Your Home.</h1>
+      <p>Navavana is a secluded, tropical forest–themed enclave of nine private villa plots at Thondebhavi, Gowribidanur Taluk. It is surrounded by mountains, with a lake right beside the property.</p>
+      <a href="#listings" class="btn btn-gold">View Villas &amp; Plots</a>
       <div class="stats">
-        <div><small>Homes Sold</small><b data-count="1200" data-suffix="+">1,200+</b></div>
-        <div><small>In the Market</small><b data-count="10" data-suffix=" yrs">10 yrs</b></div>
-        <div><small>Client Satisfaction</small><b data-count="98" data-suffix="%">98%</b></div>
+        <div><b>6,000+</b><small>Sq Ft Plot Sizes From</small></div>
+        <div><b>1.8 Acres</b><small>Selling Area</small></div>
+        <div><b>9</b><small>Villa Plots</small></div>
       </div>
     </div>
-    <div class="hero-media" id="visit">
-      <img src="images/hero.jpg" alt="Modern stone and timber house at dusk">
-      <form class="visit-card" onsubmit="return false">
-        <h3>Schedule a Visit</h3>
-        <p>Tell us what you're looking for</p>
-        <label>Name<input type="text" placeholder="John Doe"></label>
+    <div class="hero-media">
+      <img src="images/home-sidebar-img.png" alt="Lake and hills surrounding the Navavana villa enclave at Thondebhavi">
+      <form class="visit-card" id="visit" onsubmit="return false">
+        <h3>Book a Site Visit</h3>
+        <p>Walk the land, see the lake and choose your plot.</p>
+        <label>Name<input type="text" name="name" placeholder="Please Enter Your Name"></label>
         <div class="two">
-          <label>Phone<input type="tel" placeholder="0 123 456 789"></label>
-          <label>Preferred Date<input type="date"></label>
+          <label>Phone<input type="tel" name="phone" placeholder="Enter Your Mobile"></label>
+          <label>Preferred Date<input type="date" name="date" placeholder="Please Select Your Preferred Date"></label>
         </div>
-        <label>Property Type
-          <span class="sel"><select><option>House</option><option>Apartment</option><option>Villa</option><option>Loft</option></select><svg width="10" height="6"><use href="#caret"/></svg></span>
+        <label>I'm Interested In
+          <span class="sel"><select name="interest"><option>Site Visit</option><option>Villa Plot Details</option><option>Project Brochure</option></select><svg width="10" height="6"><use href="#caret"/></svg></span>
         </label>
-        <button class="btn btn-gold">Request Booking</button>
+        <button class="btn btn-gold" type="submit">Request Site Visit</button>
       </form>
     </div>
   </div>
@@ -62,68 +71,226 @@
 
 <section class="services" id="services">
   <div class="container">
-    <div class="sec-head"><h2>Our Services</h2><p>We cover the parts of buying, selling, and staging a home that most agencies leave entirely to you.</p></div>
+    <div class="sec-head"><h2>A Secluded Tropical Forest Retreat</h2><p>Navavana is planned as a private hideaway: nine homes set among lush tropical planting, mountains on every side and a lake right beside the property. Every plot comes with its own individual villa.</p></div>
     <div class="svc-cards">
-      <a href="#" class="svc reveal"><img src="images/service-listing.jpg" alt=""><span class="num">01</span><h4>Property Listing</h4><u>See More</u></a>
-      <a href="#" class="svc reveal" style="--d:.12s"><img src="images/service-staging.jpg" alt=""><span class="num">02</span><h4>Home Staging</h4><u>See More</u></a>
-      <a href="#" class="svc reveal" style="--d:.24s"><img src="images/service-legal.jpg" alt=""><span class="num">03</span><h4>Legal &amp; Paperwork</h4><u>See More</u></a>
+      <div class="svc reveal"><img src="images/n1.png" alt="A tropical forest–inspired landscape, with tree-lined boundaries wrapping every home in green"><span class="num">01</span><h4>Forest Living</h4><p>A tropical forest–inspired landscape, with tree-lined boundaries wrapping every home in green.</p></div>
+      <div class="svc reveal" style="--d:.12s"><img src="images/Misty Lake at Golden Sunrise.png" alt="A lake sits right beside the property, for calm mornings and quiet evenings by the water"><span class="num">02</span><h4>Beside the Lake</h4><p>A lake sits right beside the property, for calm mornings and quiet evenings by the water.</p></div>
+      <div class="svc reveal" style="--d:.24s"><img src="images/Golden Hour Valley Path.png" alt="Hills on every side give the enclave its privacy, its calm and its views"><span class="num">03</span><h4>Surrounded by Mountains</h4><p>Hills on every side give the enclave its privacy, its calm and its views.</p></div>
     </div>
     <div class="svc-info">
-      <div class="reveal"><h5>Virtual Tours</h5><p>Walk through a property from anywhere before booking a visit in person.</p></div>
-      <div class="reveal" style="--d:.1s"><h5>Market Analysis</h5><p>Pricing backed by local sales data, not a nationwide average.</p></div>
-      <div class="reveal" style="--d:.2s"><h5>Financing Guidance</h5><p>Introductions to lenders and help comparing mortgage options.</p></div>
+      <div class="reveal"><h5>Gated Private Enclave</h5><p>A single entry and exit gate with security and a visitors' waiting lounge.</p></div>
+      <div class="reveal" style="--d:.1s"><h5>Club-House</h5><p>A shared club-house for residents, set within its own landscaped grounds.</p></div>
+      <div class="reveal" style="--d:.2s"><h5>A Villa on Every Plot</h5><p>Each of the nine plots includes an individual villa.</p></div>
     </div>
   </div>
 </section>
 
-<section class="process">
-  <div class="container">
-    <h2>Our Process</h2>
-    <div class="steps">
-      <div class="step step-consultation reveal"><b>01</b><h4>Consultation</h4><p>We learn what you're looking for, your budget, and your timeline.</p></div>
-      <div class="step step-match reveal" style="--d:.12s"><b>02</b><h4>Curated Match</h4><p>You get a shortlist of homes that actually fit your criteria.</p></div>
-      <div class="step step-visits reveal" style="--d:.24s"><b>03</b><h4>Site Visits</h4><p>Tour shortlisted homes in person or by virtual walkthrough.</p></div>
-      <div class="step step-close reveal" style="--d:.36s"><b>04</b><h4>Close the Deal</h4><p>We manage the paperwork so you can focus on moving in.</p></div>
-    </div>
-  </div>
+<section class="process" id="process">
+  <canvas class="process-canvas" id="processCanvas" aria-hidden="true"></canvas>
 </section>
+
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+  const section = document.getElementById('process');
+  const canvas  = document.getElementById('processCanvas');
+  if (!section || !canvas) { console.error('Process section or canvas not found'); return; }
+
+  const ctx         = canvas.getContext('2d');
+  const FRAME_COUNT = 12;
+  const FRAME_PATH  = i => `scroll-animation-trees/scroll-tree-${i}.png`;
+
+  const frames = [];
+  let current = 0, target = 0, drawn = -1;
+
+  /* preload, with error logging */
+  for (let i = 1; i <= FRAME_COUNT; i++) {
+    const img = new Image();
+    img.onload  = () => { if (i === 1) { resizeCanvas(); } };
+    img.onerror = () => console.error('Frame not found:', img.src);
+    img.src = FRAME_PATH(i);
+    frames.push(img);
+  }
+
+  function resizeCanvas() {
+    const dpr = window.devicePixelRatio || 1;
+    canvas.width  = Math.max(1, canvas.clientWidth  * dpr);
+    canvas.height = Math.max(1, canvas.clientHeight * dpr);
+    drawn = -1;
+    draw(Math.round(current));
+  }
+
+  function draw(index) {
+    const img = frames[index];
+    if (!img || !img.complete || !img.naturalWidth) return;
+    if (index === drawn) return;
+    drawn = index;
+
+    const cw = canvas.width, ch = canvas.height;
+    const scale = Math.max(cw / img.naturalWidth, ch / img.naturalHeight);
+    const w = img.naturalWidth * scale, h = img.naturalHeight * scale;
+    ctx.clearRect(0, 0, cw, ch);
+    ctx.drawImage(img, (cw - w) / 2, (ch - h) / 2, w, h);
+  }
+
+  function onScroll() {
+    const top   = section.getBoundingClientRect().top;
+    const total = section.offsetHeight - window.innerHeight;
+    const p     = Math.min(1, Math.max(0, -top / total));
+    target = p * (FRAME_COUNT - 1);
+  }
+
+  function loop() {
+    current += (target - current) * 0.15;
+    if (Math.abs(target - current) < 0.01) current = target;
+    draw(Math.round(current));
+    requestAnimationFrame(loop);
+  }
+
+  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', () => { resizeCanvas(); onScroll(); });
+
+  resizeCanvas();
+  onScroll();
+  loop();
+});
+</script>
+
 
 <section class="listings" id="listings">
   <div class="container">
-    <h2>Featured Listings</h2>
+    <h2>Villas &amp; Plots</h2>
     <div class="feat reveal">
-      <img src="images/featured-main.jpg" alt="Hillside house at sunset">
+      <img src="images/Golden-Hour Tropical Villa Retreat.png" alt="Master plan of Navavana showing nine villa plots, the club-house and the lake">
       <div class="feat-card">
-        <small>Featured - For Sale</small>
-        <img src="images/featured-thumb.jpg" alt="Terrace dining overlooking hills">
-        <span class="loc">Greenwood Hills</span>
-        <h4>A hillside house built for slow mornings</h4>
-        <a href="property.html" class="btn btn-gold">View Listing</a>
+        <small>Ongoing Project</small>
+        <img src="images/background-img-4.png" alt="Tropical landscaping within the Navavana enclave">
+        <span class="loc">Navavana</span>
+        <h4>Nine private villa plots, from 6,092 to 10,678 sq ft</h4>
+        <p class="listing-description">Spread across 1.8 acres along a 7.5 m internal road, each plot at Navavana includes its own individual villa. Villa construction begins once the payment for the plot is complete.</p>
+        <img class="plot-map" src="images/future-satilite-image.png" alt="Master plan of Navavana showing nine villa plots, the club-house and the lake" loading="lazy">
+        <a href="#visit" class="btn btn-gold">Enquire About a Plot</a>
       </div>
     </div>
   </div>
 </section>
 
-<section class="testi">
-  <div class="container testi-grid">
-    <div class="tl"><h2>Client Testimonials</h2><div class="pic reveal"><img src="images/testimonial.jpg" alt=""></div></div>
-    <div class="tr reveal" style="--d:.15s">
-      <svg class="q" width="62" height="54" viewBox="0 0 62 54"><path fill="currentColor" d="M0 54V30C0 12 10 2 26 0v12C18 14 15 19 15 25h11v29H0zm34 0V30C34 12 44 2 60 0v12c-8 2-11 7-11 13h11v29H34z"/></svg>
-      <div class="stars">★★★★★</div>
-      <blockquote>Grove Estates found us a house that wasn't even on the market yet. We closed three weeks after our first call — no chasing, no pressure.</blockquote>
-      <cite>Rebecca Hart — Bought in Portland, OR</cite>
+
+<section class="process">
+  <div class="container">
+    <h2>Our Process</h2>
+    <div class="steps">
+      <div class="step step-consultation reveal in"><b>01</b><h4>Consultation</h4><p>We learn what you're looking for, your budget, and your timeline.</p></div>
+      <div class="step step-match reveal in" style="--d:.12s"><b>02</b><h4>Curated Match</h4><p>You get a shortlist of homes that actually fit your criteria.</p></div>
+      <div class="step step-visits reveal in" style="--d:.24s"><b>03</b><h4>Site Visits</h4><p>Tour shortlisted homes in person or by virtual walkthrough.</p></div>
+      <div class="step step-close reveal in" style="--d:.36s"><b>04</b><h4>Close the Deal</h4><p>We manage the paperwork so you can focus on moving in.</p></div>
     </div>
   </div>
 </section>
 
+<style>
+  .process {
+    background: linear-gradient(rgba(10, 25, 48, .76), rgba(10, 25, 48, .76)), url(images/background-img-1.jpg) center / cover no-repeat;
+    color: #fff;
+    padding: 80px 0 80px;
+}
+  .process-canvas {
+    width: 100%;
+    height: 100%;
+    display: block;}
+  .process .steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+    margin-top: 40px;}
+  .process .step {
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+  }
+  .process .step b {
+    display: block;
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+  .process .step h4 {
+    margin: 0 0 10px;
+  }
+  .process .step p {
+    margin: 0;
+  }
+  .process .reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+  }
+  .process .reveal.in {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  .process .reveal[style*="--d:"] {
+    transition-delay: var(--d);
+  }
+  .process h2 {
+    text-align: center;
+    margin-bottom: 40px;
+  }
+  .process .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  .process {
+    position: relative;
+    height: 80vh;
+  }
+  .process-canvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+  }
+  .process .container {
+    position: relative;
+    z-index: 1;
+  }
+  .process .steps {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+  .process .step {
+    flex: 1 1 200px;
+    max-width: 250px;
+  }
+  .process .step b {
+    font-size: 2rem;
+    color: #c9a455;
+  }
+  .process .step h4 {
+    font-size: 1.2rem;
+    margin: 10px 0;
+  }
+  .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+  .process .step p {
+    font-size: 0.9rem;
+  }
+
+</style>
+
 <section class="why">
   <div class="container why-grid">
-    <div class="reveal"><h2>Why Choose Us</h2><p>We only work the neighborhoods we know well, so every recommendation is grounded in real comparisons — not a database pulled from across the state.</p></div>
+    <div class="reveal"><h2>Why Navavana</h2><p>A small, gated enclave of only nine villa plots, set in a tropical forest landscape with mountains all around and a lake right beside the property, developed by PR Ventures.</p></div>
     <div class="nums">
-      <div class="reveal"><b data-count="10" data-suffix="+">10+</b><span>In The Market</span></div>
-      <div class="reveal" style="--d:.1s"><b data-count="1200" data-suffix="+">1,200+</b><span>Home Sold</span></div>
-      <div class="reveal" style="--d:.2s"><b data-count="35" data-suffix="">35</b><span>Agent Nationwide</span></div>
-      <div class="reveal" style="--d:.3s"><b data-count="98" data-suffix="%">98%</b><span>Client Satisfaction</span></div>
+      <div class="reveal"><b>1.8 Acres</b><span>Selling Area</span></div>
+      <div class="reveal" style="--d:.1s"><b>9</b><span>Villa Plots</span></div>
+      <div class="reveal" style="--d:.2s"><b>10,678 Sq Ft</b><span>Largest Plot</span></div>
+      <div class="reveal" style="--d:.3s"><b>7.5 m</b><span>Internal Road</span></div>
     </div>
   </div>
 </section>
@@ -131,61 +298,131 @@
 <section class="faq" id="faq">
   <div class="container faq-grid">
     <div class="reveal">
-      <span class="eyebrow">[Frequently Asked Questions]</span>
-      <h2>Answers Before You Make a Move</h2>
-      <p class="faq-intro">Get clear answers about buying, selling, and visiting homes with Growstate.</p>
+      <span class="eyebrow">Frequently Asked Questions</span>
+      <h2>Answers Before You Visit</h2>
+      <p class="faq-intro">Everything you need to know about Navavana before your site visit.</p>
     </div>
     <div class="faq-list reveal" style="--d:.12s">
       <details class="faq-item">
-        <summary>What types of properties do you represent?</summary>
-        <p>We represent houses, apartments, villas, lofts, and select farmland properties. Every listing is reviewed for location, condition, and market value before it is recommended.</p>
+        <summary>How many villas are there at Navavana?</summary>
+        <p>There are nine villa plots spread across a selling area of 1.8 acres. Each plot includes an individual villa.</p>
       </details>
       <details class="faq-item">
-        <summary>Can I schedule an in-person property visit?</summary>
-        <p>Yes. Use the Schedule a Visit form or book a visit with one of our agents. We will confirm the date and share the details for your preferred property.</p>
+        <summary>What are the plot sizes?</summary>
+        <p>Plot sizes start from 6,092 sq ft, and the largest plot is 10,678 sq ft.</p>
       </details>
       <details class="faq-item">
-        <summary>Do you offer virtual tours?</summary>
-        <p>Many of our listings include virtual walkthroughs. They allow you to explore the layout and key features remotely before arranging an in-person visit.</p>
+        <summary>When does construction of my villa begin?</summary>
+        <p>Construction of your villa begins once the payment for your plot is complete.</p>
       </details>
       <details class="faq-item">
-        <summary>How do you determine a property's price?</summary>
-        <p>We compare recent local sales, property condition, neighborhood trends, and current demand. This gives you a practical price range grounded in the area—not a statewide estimate.</p>
+        <summary>Where is Navavana located?</summary>
+        <p>Navavana is near Thondebhavi in Gowribidanur Taluk. The ACC Cement factory is a well-known landmark nearby.</p>
       </details>
       <details class="faq-item">
-        <summary>Can you help with financing and paperwork?</summary>
-        <p>We can introduce you to trusted lenders and help compare mortgage options. We also coordinate the legal and documentation process through closing.</p>
+        <summary>What amenities does the project have?</summary>
+        <p>Navavana has a gated entry and exit with security and a visitors' waiting lounge, a club-house, a 7.5 m internal road ending in a landscaped circle, a tree-lined compound and a dedicated pump house.</p>
       </details>
       <details class="faq-item">
-        <summary>How quickly can I make an offer or close?</summary>
-        <p>Timing depends on the property, financing, and local requirements. Once we understand your goals, we will outline the key steps and expected timeline.</p>
+        <summary>How do I book a site visit?</summary>
+        <p>Fill in the "Book a Site Visit" form on this page with your name, phone number and preferred date, and our team will get in touch to arrange your visit.</p>
       </details>
     </div>
   </div>
 </section>
 
-<div class="banner"><img src="images/banner.jpg" alt="Lakeside homes at dusk"></div>
+
+<section class="home-cta"><div class="container"><h2>Live Among the Trees, Beside the Lake</h2><p>Visit the site and choose your plot.</p><div class="home-cta-actions"><a href="contact.html#visit" class="btn btn-gold">Book a Site Visit</a><a href="https://wa.me/919966992122" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></div></div></section>
 
 <footer id="contact">
   <div class="container">
-    <div class="cta reveal"><span class="eyebrow">Let's find your home</span><h2>Connect With an Agent Who Listens</h2><a href="#visit" class="btn btn-gold">Book a Visit</a></div>
     <div class="f-grid">
-      <div><a href="#" class="logo gold"><svg class="logo-i" width="69" height="47"><use href="#logo"/></svg><span>Growstate</span></a>
-        <p>We craft home searches that support real life with agents who know every block.</p>
-        <div class="soc">
-          <a href="#" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>
-          <a href="#" aria-label="X"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 1.2h3.7l-8 9.2L24 22.8h-7.4l-5.8-7.6-6.6 7.6H.5l8.6-9.8L0 1.2h7.6l5.2 6.9 6.1-6.9zm-1.3 19.4h2L6.5 3.3H4.3l13.3 17.3z"/></svg></a>
-          <a href="#" aria-label="YouTube"><svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>
-        </div></div>
-      <div><h5>Navigate</h5><a href="#listings">Listings</a><a href="#services">Services</a><a href="about.html">About Us</a><a href="#">Agents</a></div>
-      <div><h5>Contact</h5><a href="mailto:ex@domain.com">ex@domain.com</a><a href="tel:+0123456789">+0 123 456 78 9</a><span>Melbourne Storewest, 233 Apartment 11, AUS</span><span>08:30 am – 05:30 pm</span></div>
-      <div><h5>Stay Update</h5><p>New listings and market notes, once a week.</p>
-        <form onsubmit="return false"><label>Email<input type="email" placeholder="Email"></label><button class="btn btn-gold">Send</button></form></div>
+      <div><a href="index.html" class="logo gold"><svg class="logo-i" width="69" height="47"><use href="#logo"/></svg><span class="logo-copy"><span class="logo-name">NAVAVANA</span></span></a>
+        <p>Nine private villas in a tropical forest setting, beside the lake at Thondebhavi. A PR Ventures development.</p>
+        <div class="footer-socials" role="group" aria-label="Social media">
+          <span class="footer-social-icon"><svg viewBox="0 0 24 24" role="img" aria-label="Instagram"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="social-dot" cx="18" cy="6" r="1"/></svg></span>
+          <span class="footer-social-icon"><svg viewBox="0 0 24 24" role="img" aria-label="Facebook"><path class="social-fill" d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3V10H7.3v3h2.8v8z"/></svg></span>
+          <span class="footer-social-icon"><svg viewBox="0 0 24 24" role="img" aria-label="YouTube"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8ZM9.7 15.3V8.7l5.8 3.3z"/></svg></span>
+          <span class="footer-social-icon"><svg viewBox="0 0 24 24" role="img" aria-label="LinkedIn"><path class="social-fill" d="M5.2 8.5a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM3.6 10h3.2v10H3.6zM9 10h3.1v1.4h.1a3.4 3.4 0 0 1 3.1-1.7c3.3 0 3.9 2.1 3.9 4.8V20H16v-4.9c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H9z"/></svg></span>
+        </div>
+      </div>
+      <div><h5>Explore</h5><a href="index.html">Home</a><a href="about.html">About Us</a><a href="life-at-navavana.html">Life at Navavana</a><a href="blogs.html">Blogs</a><a href="dyuloka.html">Dyuloka</a><a href="contact.html">Contact Us</a></div>
+      <div><h5>Project Site</h5><span>Sy. No. 155, Thondebhavi, Gowribidanur Taluk</span><span>Landmark: near ACC Cement factory</span></div>
     </div>
-    <div class="copy">Copyright © All Right Reserved</div>
+    <div class="copy">© 2026 PR Ventures. All rights reserved. Developed By <a style="font-weight: bold;" href="https://www.example.com" target="_blank" rel="noopener noreferrer">thinkB<span style="color: #ff0000;">.</span></a></div>
   </div>
 </footer>
 
+
+
+
+<div id="butterfly">
+  <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="wg" x1="1" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#6fd3ff"/>
+        <stop offset="0.6" stop-color="#2a8bff"/>
+        <stop offset="1" stop-color="#1236a8"/>
+      </linearGradient>
+      <radialGradient id="shade" cx="1" cy="0.55" r="0.9">
+        <stop offset="0" stop-color="#2a1208" stop-opacity=".55"/>
+        <stop offset="0.45" stop-color="#2a1208" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="bodyg" cx="0.35" cy="0.3" r="0.9">
+        <stop offset="0" stop-color="#4a3a36"/>
+        <stop offset="1" stop-color="#150d0b"/>
+      </radialGradient>
+
+      <g id="wing">
+        <path d="M49 47 C44 30 30 12 10 10 C4 14 4 26 8 36 C12 46 30 54 49 52Z" fill="url(#wg)"/>
+        <path d="M49 52 C34 53 18 56 15 68 C14 78 24 84 32 80 C40 74 46 66 49 60Z" fill="url(#wg)"/>
+        <path d="M10 10 C4 14 4 26 8 36 C14 28 20 21 31 15 C23 10 16 8 10 10Z" fill="#17100d" opacity=".9"/>
+        <path d="M49 47 C44 30 30 12 10 10 C4 14 4 26 8 36 C12 46 30 54 49 52Z M49 52 C34 53 18 56 15 68 C14 78 24 84 32 80 C40 74 46 66 49 60Z" fill="url(#shade)"/>
+        <g stroke="#17100d" stroke-width="1.1" fill="none" stroke-linecap="round">
+          <path d="M49 49 C38 34 24 20 12 13"/>
+          <path d="M49 50 C34 42 18 36 8 30"/>
+          <path d="M49 51 C34 49 20 47 11 43"/>
+          <path d="M49 54 C38 57 26 62 18 66"/>
+          <path d="M49 56 C40 62 32 70 26 79"/>
+          <path d="M49 58 C44 64 40 69 37 75"/>
+        </g>
+        <path d="M49 47 C44 30 30 12 10 10 C4 14 4 26 8 36 C12 46 30 54 49 52Z M49 52 C34 53 18 56 15 68 C14 78 24 84 32 80 C40 74 46 66 49 60Z" fill="none" stroke="#17100d" stroke-width="2.4" stroke-linejoin="round"/>
+        <g fill="#fff6e6">
+          <circle cx="11" cy="22" r="1.3"/><circle cx="12" cy="30" r="1.2"/>
+          <circle cx="16" cy="12.5" r="1.1"/><circle cx="21" cy="12" r="1"/>
+          <circle cx="14" cy="41" r="1.1"/><circle cx="18" cy="76" r="1.2"/>
+          <circle cx="25" cy="81" r="1.2"/><circle cx="17" cy="70" r="1"/>
+          <circle cx="32" cy="79" r="1"/>
+        </g>
+      </g>
+    </defs>
+
+    <g id="wings">
+      <g id="wingL"><use href="#wing"/></g>
+      <g id="wingR" transform="translate(100 0) scale(-1 1)"><use href="#wing"/></g>
+    </g>
+
+    <path d="M50 38 C54 40 55 52 54 62 C53 72 51 76 50 78 C49 76 47 72 46 62 C45 52 46 40 50 38Z" fill="url(#bodyg)"/>
+    <g stroke="#0c0706" stroke-width=".7" opacity=".7">
+      <path d="M46.5 50 H53.5"/><path d="M46.3 56 H53.7"/>
+      <path d="M46.6 62 H53.4"/><path d="M47 68 H53"/>
+    </g>
+    <ellipse cx="50" cy="35" rx="4.2" ry="4.6" fill="url(#bodyg)"/>
+    <circle cx="47.6" cy="33.6" r="1.4" fill="#0c0706"/>
+    <circle cx="52.4" cy="33.6" r="1.4" fill="#0c0706"/>
+    <g fill="#fff" opacity=".85">
+      <circle cx="48.2" cy="43" r=".8"/><circle cx="51.8" cy="43" r=".8"/>
+      <circle cx="48.8" cy="47" r=".7"/><circle cx="51.2" cy="47" r=".7"/>
+    </g>
+    <path d="M48.5 31.5 C46 24 42 19 38 17 M51.5 31.5 C54 24 58 19 62 17" stroke="#150d0b" stroke-width="1" fill="none" stroke-linecap="round"/>
+    <circle cx="37.6" cy="16.8" r="1.4" fill="#150d0b"/>
+    <circle cx="62.4" cy="16.8" r="1.4" fill="#150d0b"/>
+  </svg>
+</div>
+
+<script src="butterfly.js"></script>
 <script src="script.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
 </body>
 </html>
