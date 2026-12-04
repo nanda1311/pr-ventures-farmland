@@ -1,0 +1,81 @@
+#bear {
+  --s: 0.6;
+
+  /* base sizes (don't change these, they match your images) */
+  --frames: 4;
+  --walk-w: calc(222px * var(--s));
+  --walk-h: calc(134px * var(--s));
+  --stand-w: calc(200px * var(--s));
+  --stand-h: calc(148px * var(--s));
+  --walk-speed: 0.9s;  /* time for one full walk cycle */
+
+  position: fixed;
+  left: 0;
+  bottom: env(safe-area-inset-bottom, 0px);  /* stays above phone home bar */
+  width: var(--walk-w);
+  height: var(--stand-h);
+  pointer-events: none;
+  z-index: 9998;
+  will-change: transform;
+}
+
+/* smaller on tablets and phones */
+@media (max-width: 768px) { #bear { --s: 0.5; } }
+@media (max-width: 480px) { #bear { --s: 0.38; } }
+
+/* flips BOTH poses when the bear heads left */
+.bear-flip {
+  position: absolute;
+  inset: 0;
+}
+#bear.left .bear-flip {
+  transform: scaleX(-1);
+}
+
+.bear-walk,
+.bear-stand {
+  position: absolute;
+  bottom: 0;
+  transition: opacity 0.35s ease;
+  filter: drop-shadow(0 calc(6px * var(--s)) calc(5px * var(--s)) rgba(0, 0, 0, 0.25));
+}
+
+/* ---- walking bear (sprite sheet) ---- */
+.bear-walk {
+  left: 0;
+  width: var(--walk-w);
+  height: var(--walk-h);
+  background: url("bear-images/bear-walk.png") 0 0 / calc(var(--walk-w) * var(--frames)) 100% no-repeat;
+  animation: bear-walk var(--walk-speed) steps(var(--frames)) infinite;
+  animation-play-state: paused;
+}
+
+@keyframes bear-walk {
+  to { background-position-x: calc(var(--walk-w) * var(--frames) * -1); }
+}
+
+/* ---- bear looking at the user ---- */
+.bear-stand {
+  left: calc((var(--walk-w) - var(--stand-w)) / 2);
+  width: var(--stand-w);
+  height: var(--stand-h);
+  background: url("bear-images/bear-stand.png") center bottom / contain no-repeat;
+  transform-origin: bottom center;
+  animation: bear-breathe 3s ease-in-out infinite;
+}
+
+@keyframes bear-breathe {
+  0%, 100% { transform: scaleY(1); }
+  50%      { transform: scaleY(1.012); }
+}
+
+/* ---- switching poses ---- */
+#bear.walking .bear-walk   { opacity: 1; animation-play-state: running; }
+#bear.walking .bear-stand  { opacity: 0; }
+#bear.standing .bear-walk  { opacity: 0; }
+#bear.standing .bear-stand { opacity: 1; }
+
+/* respect "reduce motion" settings */
+@media (prefers-reduced-motion: reduce) {
+  .bear-stand { animation: none; }
+}
