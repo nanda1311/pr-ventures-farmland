@@ -210,4 +210,37 @@
     if (activeModal === lightbox && event.key === 'ArrowRight') showGalleryItem(activeGalleryIndex + 1);
     if (activeModal === lightbox && event.key === 'ArrowLeft') showGalleryItem(activeGalleryIndex - 1);
   });
+
+  if (!document.querySelector('.fixed-actions')) {
+    var fixedActions = document.createElement('div');
+    fixedActions.className = 'fixed-actions';
+    fixedActions.setAttribute('aria-label', 'Quick actions');
+
+    var whatsapp = document.createElement('a');
+    whatsapp.className = 'fixed-whatsapp';
+    whatsapp.href = 'https://wa.me/919742588833';
+    whatsapp.target = '_blank';
+    whatsapp.rel = 'noopener noreferrer';
+    whatsapp.setAttribute('aria-label', 'Chat on WhatsApp');
+    whatsapp.innerHTML = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3A12.78 12.78 0 0 0 5.1 22.38L3.12 29l6.79-1.94A12.93 12.93 0 1 0 16.04 3Zm0 23.17a10.17 10.17 0 0 1-5.19-1.42l-.37-.22-4.02 1.15 1.18-3.92-.25-.4A10.24 10.24 0 1 1 16.04 26.17Zm5.63-7.68c-.31-.16-1.83-.9-2.11-1-.28-.1-.49-.16-.7.16-.21.31-.8 1-.98 1.21-.18.21-.36.23-.67.08-.31-.16-1.31-.48-2.49-1.53a9.27 9.27 0 0 1-1.72-2.13c-.18-.31-.02-.48.13-.63.14-.14.31-.36.46-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.02-.54-.08-.16-.7-1.69-.96-2.31-.25-.61-.51-.52-.7-.53h-.6c-.21 0-.54.08-.82.39-.28.31-1.08 1.05-1.08 2.57 0 1.51 1.11 2.98 1.26 3.19.16.21 2.18 3.33 5.28 4.67.74.32 1.32.51 1.77.65.74.24 1.42.21 1.95.13.59-.09 1.83-.75 2.08-1.47.26-.72.26-1.34.18-1.47-.08-.13-.28-.21-.59-.36Z"/></svg>';
+
+    var backToTop = document.createElement('button');
+    backToTop.className = 'back-to-top';
+    backToTop.type = 'button';
+    backToTop.setAttribute('aria-label', 'Back to top');
+    backToTop.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5"/><path d="m5 12 7-7 7 7"/></svg>';
+    backToTop.addEventListener('click', function () {
+      window.scrollTo({ top: 0, behavior: reduceMotion ? 'auto' : 'smooth' });
+    });
+
+    function updateBackToTop() {
+      backToTop.classList.toggle('visible', window.scrollY > 300);
+    }
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    updateBackToTop();
+
+    fixedActions.appendChild(whatsapp);
+    fixedActions.appendChild(backToTop);
+    document.body.appendChild(fixedActions);
+  }
 })();
