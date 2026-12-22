@@ -58,6 +58,46 @@
     });
   });
 
+  document.querySelectorAll('[data-testimonial-slider]').forEach(function (slider) {
+    var pages = Array.prototype.slice.call(slider.querySelectorAll('.home-testimonial-page'));
+    var dots = Array.prototype.slice.call(slider.querySelectorAll('[data-testimonial-page]'));
+    var status = slider.querySelector('.testimonial-status');
+    if (!pages.length) return;
+    var activeIndex = pages.findIndex(function (page) { return page.classList.contains('is-active'); });
+    var totalTestimonials = pages.reduce(function (total, page) {
+      return total + page.querySelectorAll('.home-testimonial-card').length;
+    }, 0);
+
+    function showPage(index) {
+      activeIndex = (index + pages.length) % pages.length;
+      pages.forEach(function (page, pageIndex) {
+        var isActive = pageIndex === activeIndex;
+        page.classList.toggle('is-active', isActive);
+        page.setAttribute('aria-hidden', String(!isActive));
+      });
+      dots.forEach(function (dot, dotIndex) {
+        var isActive = dotIndex === activeIndex;
+        dot.classList.toggle('is-active', isActive);
+        dot.setAttribute('aria-pressed', String(isActive));
+      });
+      var firstNumber = activeIndex * 3 + 1;
+      var lastNumber = Math.min(firstNumber + 2, totalTestimonials);
+      status.textContent = 'Testimonials ' + firstNumber + '-' + lastNumber + ' of ' + totalTestimonials;
+    }
+
+    slider.querySelector('[data-testimonial-prev]').addEventListener('click', function () {
+      showPage(activeIndex - 1);
+    });
+    slider.querySelector('[data-testimonial-next]').addEventListener('click', function () {
+      showPage(activeIndex + 1);
+    });
+    dots.forEach(function (dot) {
+      dot.addEventListener('click', function () {
+        showPage(Number(dot.dataset.testimonialPage));
+      });
+    });
+  });
+
   document.querySelectorAll('.burger').forEach(function (button) {
     var links = button.closest('.nav-in').querySelector('.links');
     button.addEventListener('click', function () {

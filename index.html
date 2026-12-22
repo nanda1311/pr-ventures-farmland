@@ -9,7 +9,6 @@
 <link rel="stylesheet" href="butterfly.css">
 <link rel="stylesheet" href="bear.css">
 </head>
-
 <body>
 
 <svg width="0" height="0" style="position:absolute"><defs>
@@ -27,7 +26,6 @@
         <summary>Projects</summary>
         <div class="nav-dropdown-menu">
           <a href="dyuloka.html">Dyuloka</a>
-          <a href="life-at-ursava.html">Ursava</a>
         </div>
       </details>
       <a href="blogs.html">Blogs</a>
@@ -39,6 +37,8 @@
 </header>
 
 <section class="hero">
+  <video class="hero-video" autoplay muted loop playsinline poster="images/background-img-2.png" aria-hidden="true"><source src="images/Untitled design.mp4" type="video/mp4"></video>
+  <div class="hero-shade" aria-hidden="true"></div>
   <div class="container hero-grid">
     <div class="hero-text">
       <span class="eyebrow">MORE THAN JUST LAND</span>
@@ -59,9 +59,9 @@
   <div class="container">
     <div class="sec-head"><h2>Managed Farmland at Ursava</h2><p>Explore managed farmland set among lush tropical planting, mountains and a lake beside the property. Ursava is planned around its land, landscape and shared amenities.</p></div>
     <div class="svc-cards">
-      <div class="svc reveal"><img src="images/Serene Tropical Orchard Plantation.png" alt="Green farmland at Ursava"><span class="num">01 Managed Farmland</span><p>Farmland ownership is the heart of Ursava. Ask our team for the management plan, services and terms.</p></div>
-      <div class="svc reveal" style="--d:.12s"><img src="images/Misty Lake at Golden Sunrise.png" alt="A lake sits right beside the property, for calm mornings and quiet evenings by the water"><span class="num">02 Beside the Lake</span><p>A lake sits right beside the property, for calm mornings and quiet evenings by the water.</p></div>
-      <div class="svc reveal" style="--d:.24s"><img src="images/Golden Hour Valley Path.png" alt="Hills on every side give the enclave its privacy, its calm and its views"><span class="num">03 Surrounded by Mountains</span><p>Hills on every side give the enclave its privacy, its calm and its views.</p></div>
+      <div class="svc reveal"><img src="images/Serene Tropical Orchard Plantation.png" alt="Green farmland at Ursava"><span class="num">Managed Farmland</span><p>Farmland ownership is the heart of Ursava. Ask our team for the management plan, services and terms.</p></div>
+      <div class="svc reveal" style="--d:.12s"><img src="images/Misty Lake at Golden Sunrise.png" alt="A lake sits right beside the property, for calm mornings and quiet evenings by the water"><span class="num">Beside the Lake and Surrounded by Mountains</span><p>A lake sits right beside the property, Hills on every side give the enclave its privacy, its calm and its views.</p></div>
+      <div class="svc reveal" style="--d:.24s"><img src="images/Sunset Lakeside Modern Retreat.png" alt="A small modern villa beside the lake at sunset"><span class="num">A Villa in Nature</span><p>A peaceful villa offers a comfortable place to unwind, enjoy the natural surroundings and spend time with family and friends.</p></div>
     </div>
     <div class="svc-info">
       <div class="reveal"><h5>Gated Private Enclave</h5><p>A single entry and exit gate with security and a visitors' waiting lounge.</p></div>
@@ -153,13 +153,11 @@ document.addEventListener('DOMContentLoaded', function () {
         <span class="loc">Ursava</span>
         <h4>Nine managed farmland parcels, from 6,092 to 10,678 sq ft</h4>
         <p class="listing-description">Ursava farmland spans 1.8 acres, with nine parcels connected by a 7.5 m internal road. Explore the parcel layout, shared amenities and management plan with our team.</p>
-        <img class="plot-map" src="images/future-satilite-image.png" alt="Ursava farmland layout showing nine parcels, shared spaces and the lake" loading="lazy">
         <a href="#visit" class="btn btn-gold">Enquire About Farmland</a>
       </div>
     </div>
   </div>
 </section>
-
 
 <section class="process process-steps">
   <div class="container">
@@ -269,14 +267,116 @@ document.addEventListener('DOMContentLoaded', function () {
 
 </style>
 
-<section class="why">
-  <div class="container why-grid">
-    <div class="reveal"><h2>Why Ursava</h2><p>A managed farmland development of nine parcels in a tropical forest landscape, with mountains around and a lake beside the property.</p></div>
-    <div class="nums">
-      <div class="reveal"><b>1.8 Acres</b><span>Farmland Area</span></div>
-      <div class="reveal" style="--d:.1s"><b>9</b><span>Farmland Parcels</span></div>
-      <div class="reveal" style="--d:.2s"><b>10,678 Sq Ft</b><span>Largest Parcel</span></div>
-      <div class="reveal" style="--d:.3s"><b>7.5 m</b><span>Internal Road</span></div>
+<section class="why home-why">
+  <div class="container why-grid home-why-grid">
+    <div class="home-why-heading reveal"><span class="eyebrow">Why Ursava</span><h2>Farmland, thoughtfully planned</h2><p>A managed farmland development set among tropical planting, with nine parcels, mountains around and a lake beside the property. Select a card to explore the key details.</p></div>
+    <div class="home-why-cards">
+      <details class="home-why-card reveal">
+        <summary><img src="images/Serene Tropical Orchard Plantation.png" alt=""><span class="home-why-card-copy"><b>1.8 Acres</b><span>Farmland Area</span><small class="home-why-card-hint"><span class="home-why-card-hint-closed">Explore +</span><span class="home-why-card-hint-open">Close −</span></small></span></summary>
+        <p class="home-why-card-detail">The managed farmland development spans 1.8 acres and is planned as a shared countryside setting.</p>
+      </details>
+      <details class="home-why-card reveal" style="--d:.1s">
+        <summary><img src="images/ursava-layout-map.png" alt=""><span class="home-why-card-copy"><b>9 Parcels</b><span>Farmland Plots</span><small class="home-why-card-hint"><span class="home-why-card-hint-closed">Explore +</span><span class="home-why-card-hint-open">Close −</span></small></span></summary>
+        <p class="home-why-card-detail">The layout includes nine farmland parcels. Review the current plan with the team during a site visit.</p>
+      </details>
+      <details class="home-why-card reveal" style="--d:.2s">
+        <summary><img src="images/Planned Green Countryside Estate.png" alt=""><span class="home-why-card-copy"><b>10,678 Sq Ft</b><span>Largest Parcel</span><small class="home-why-card-hint"><span class="home-why-card-hint-closed">Explore +</span><span class="home-why-card-hint-open">Close −</span></small></span></summary>
+        <p class="home-why-card-detail">10,678 sq ft is the largest parcel size listed for Ursava.</p>
+      </details>
+      <details class="home-why-card reveal" style="--d:.3s">
+        <summary><img src="images/Winding Roads Through Green Farmland.png" alt=""><span class="home-why-card-copy"><b>7.5 m</b><span>Internal Road</span><small class="home-why-card-hint"><span class="home-why-card-hint-closed">Explore +</span><span class="home-why-card-hint-open">Close −</span></small></span></summary>
+        <p class="home-why-card-detail">The farmland parcels connect to a 7.5 m internal road.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<section class="home-life-film" aria-labelledby="home-life-film-title">
+  <div class="container">
+    <div class="home-life-film-heading">
+      <span class="eyebrow">Ursava on Film</span>
+      <h2 id="home-life-film-title">Ursava from Above</h2>
+      <p>A view of the site, the lake and the hills that surround it.</p>
+    </div>
+    <div class="home-life-film-frame"><video controls playsinline preload="metadata"><source src="images/drone_shot_c074cc5d (14).mp4" type="video/mp4"></video></div>
+  </div>
+</section>
+
+<section class="home-blogs" aria-labelledby="home-blogs-title">
+  <div class="container">
+    <div class="home-blogs-heading">
+      <div><span class="eyebrow">From the Ursava Journal</span><h2 id="home-blogs-title">Guides for Your Farmland Journey</h2></div>
+      <a class="btn btn-navy" href="blogs.html">Explore All Blogs</a>
+    </div>
+    <div class="home-blog-grid">
+      <a class="home-blog-card reveal" href="blogs/introducing-ursava.html">
+        <span class="home-blog-image"><img src="images/blogs/managed-farmland.jpg" alt="Illustration of farmland and a management checklist" loading="lazy"></span>
+        <span class="home-blog-content"><span class="home-blog-category">Ownership Guide</span><strong>Managed Farmland: What You’re Buying and How It Works</strong><span class="home-blog-excerpt">Understand the land, shared infrastructure and management agreement before making a decision.</span><span class="home-blog-link">Read Article <span aria-hidden="true">→</span></span></span>
+      </a>
+      <a class="home-blog-card reveal" style="--d:.12s" href="blogs/villa-plot-vs-city-apartment.html">
+        <span class="home-blog-image"><img src="images/blogs/ownership-costs.jpg" alt="Illustration of farmland purchase notes and cost planning" loading="lazy"></span>
+        <span class="home-blog-content"><span class="home-blog-category">Budget Guide</span><strong>Farmland Ownership Costs: Questions to Ask Before Committing</strong><span class="home-blog-excerpt">Map out purchase, recurring and conditional costs so you can understand the full commitment.</span><span class="home-blog-link">Read Article <span aria-hidden="true">→</span></span></span>
+      </a>
+      <a class="home-blog-card reveal" style="--d:.24s" href="blogs/lakeside-living.html">
+        <span class="home-blog-image"><img src="images/blogs/a-day-at-ursava.jpg" alt="Illustrated dawn landscape with farmland, hills and a nearby lake" loading="lazy"></span>
+        <span class="home-blog-content"><span class="home-blog-category">Ursava Landscape</span><strong>A Day at Ursava: Exploring the Land, Lake and Surroundings</strong><span class="home-blog-excerpt">A practical guide to what to observe and ask about when you visit the property.</span><span class="home-blog-link">Read Article <span aria-hidden="true">→</span></span></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="home-videos" aria-labelledby="home-videos-title">
+  <div class="container">
+    <div class="home-videos-heading">
+      <span class="eyebrow">Ursava on Film</span>
+      <h2 id="home-videos-title">Videos</h2>
+    </div>
+    <div class="video-grid">
+      <button class="video-card" type="button" data-video="images/drone_shot_c074cc5d (14).mp4" data-poster="images/Serene Tropical Orchard Plantation.png">
+        <span class="video-card-image"><img src="images/Serene Tropical Orchard Plantation.png" alt="View across the managed farmland at Ursava" loading="lazy"></span>
+        <span>Ursava from Above</span>
+      </button>
+      <button class="video-card" type="button" data-video="images/a_walkthrough_in_the_path_772cc081.mp4" data-poster="images/n3.png">
+        <span class="video-card-image"><img src="images/n3.png" alt="Entrance and internal road at Ursava" loading="lazy"></span>
+        <span>Walk Through the Site</span>
+      </button>
+      <button class="video-card" type="button" data-video="images/Animate_scene_with_subtle_movement_c9c23c78.mp4" data-poster="images/img2.png">
+        <span class="video-card-image"><img src="images/img2.png" alt="Golden hour over the lake beside Ursava" loading="lazy"></span>
+        <span>Sunset by the Lake</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="home-testimonials" aria-labelledby="home-testimonials-title">
+  <div class="container">
+    <div class="home-testimonials-heading">
+      <span class="eyebrow">Sample testimonials</span>
+      <h2 id="home-testimonials-title">Perspectives from the Land</h2>
+      <p>These are temporary sample quotes. Replace them with verified visitor feedback before publishing.</p>
+    </div>
+    <div class="home-testimonial-slider" data-testimonial-slider role="region" aria-label="Sample testimonials">
+      <div class="home-testimonial-stage">
+        <div class="home-testimonial-page is-active" role="group" aria-roledescription="slide" aria-label="Testimonials 1 through 3 of 6" aria-hidden="false">
+          <figure class="home-testimonial-card"><span class="testimonial-mark" aria-hidden="true">“</span><blockquote>Walking the land and seeing the layout in person helped us understand the setting and ask more informed questions.</blockquote><figcaption>Sample visitor 01</figcaption></figure>
+          <figure class="home-testimonial-card"><span class="testimonial-mark" aria-hidden="true">“</span><blockquote>The quiet surroundings and open views made the visit feel like a welcome change of pace.</blockquote><figcaption>Sample visitor 02</figcaption></figure>
+          <figure class="home-testimonial-card"><span class="testimonial-mark" aria-hidden="true">“</span><blockquote>We appreciated having time to review the parcel plan and ask how the farmland management works.</blockquote><figcaption>Sample visitor 03</figcaption></figure>
+        </div>
+        <div class="home-testimonial-page" role="group" aria-roledescription="slide" aria-label="Testimonials 4 through 6 of 6" aria-hidden="true">
+          <figure class="home-testimonial-card"><span class="testimonial-mark" aria-hidden="true">“</span><blockquote>The visit gave us a clearer picture of the shared spaces and the surrounding landscape.</blockquote><figcaption>Sample visitor 04</figcaption></figure>
+          <figure class="home-testimonial-card"><span class="testimonial-mark" aria-hidden="true">“</span><blockquote>It was helpful to explore the site at our own pace and note the questions we wanted answered.</blockquote><figcaption>Sample visitor 05</figcaption></figure>
+          <figure class="home-testimonial-card"><span class="testimonial-mark" aria-hidden="true">“</span><blockquote>Seeing the location firsthand made it easier to think through what to check before deciding.</blockquote><figcaption>Sample visitor 06</figcaption></figure>
+        </div>
+      </div>
+      <div class="home-testimonial-controls">
+        <button class="testimonial-arrow" type="button" data-testimonial-prev aria-label="Previous testimonial">←</button>
+        <div class="home-testimonial-dots" role="group" aria-label="Choose a testimonial">
+          <button type="button" class="testimonial-dot is-active" data-testimonial-page="0" aria-label="Show testimonials 1 through 3" aria-pressed="true"></button>
+          <button type="button" class="testimonial-dot" data-testimonial-page="1" aria-label="Show testimonials 4 through 6" aria-pressed="false"></button>
+        </div>
+        <button class="testimonial-arrow" type="button" data-testimonial-next aria-label="Next testimonial">→</button>
+      </div>
+      <p class="testimonial-status" aria-live="polite" aria-atomic="true">Testimonials 1-3 of 6</p>
     </div>
   </div>
 </section>
@@ -333,13 +433,17 @@ document.addEventListener('DOMContentLoaded', function () {
           <span class="footer-social-icon"><svg viewBox="0 0 24 24" role="img" aria-label="LinkedIn"><path class="social-fill" d="M5.2 8.5a1.8 1.8 0 1 0 0-3.6 1.8 1.8 0 0 0 0 3.6ZM3.6 10h3.2v10H3.6zM9 10h3.1v1.4h.1a3.4 3.4 0 0 1 3.1-1.7c3.3 0 3.9 2.1 3.9 4.8V20H16v-4.9c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V20H9z"/></svg></span>
         </div>
       </div>
-      <div><h5>Explore</h5><a href="index.html">Home</a><a href="about.html">About Us</a><a href="life-at-ursava.html">Farmland Gallery</a><a href="blogs.html">Blogs</a><a href="dyuloka.html">Dyuloka</a><a href="contact.html">Contact Us</a></div>
-      <div><h5>Project Site</h5><span>Sy. No. 155, Thondebhavi, Gowribidanur Taluk</span><span>Landmark: near ACC Cement factory</span></div>
+      <div><a href="index.html">Home</a><a href="about.html">About Us</a><a href="life-at-ursava.html">Farmland Gallery</a><a href="blogs.html">Blogs</a><a href="dyuloka.html">Dyuloka</a><a href="contact.html">Contact Us</a></div>
+      <div><span>Sy. No. 155, Thondebhavi, Gowribidanur Taluk</span><span>Landmark: near ACC Cement factory</span></div>
     </div>
     <div class="copy">© 2026 PR Ventures. All rights reserved. Developed By <a style="font-weight: bold;" href="https://www.example.com" target="_blank" rel="noopener noreferrer">thinkB<span style="color: #ff0000;">.</span></a></div>
   </div>
 </footer>
 
+<div class="media-modal video-modal home-video-modal" id="video-modal" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+  <button class="modal-close" type="button" aria-label="Close video">×</button>
+  <video controls playsinline></video>
+</div>
 
 <!--
 
