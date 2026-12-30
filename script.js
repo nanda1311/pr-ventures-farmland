@@ -1,4 +1,17 @@
 (function () {
+  document.querySelectorAll('.f-grid').forEach(function (grid) {
+    var socialLinks = grid.querySelector('.footer-socials');
+    if (!socialLinks) return;
+
+    var landmarkColumn = Array.prototype.find.call(grid.children, function (column) {
+      return /landmark/i.test(column.textContent);
+    });
+
+    if (landmarkColumn && !landmarkColumn.contains(socialLinks)) {
+      landmarkColumn.appendChild(socialLinks);
+    }
+  });
+
   var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var supportsMotion = !reduceMotion && 'IntersectionObserver' in window;
 
@@ -25,8 +38,7 @@
       '.dyuloka-section-heading',
       '.dyuloka-approval-card',
       '.dyuloka-news-card',
-      '.f-grid > div',
-      '.copy'
+      '.f-grid > div'
     ].forEach(function (selector) {
       document.querySelectorAll(selector).forEach(function (el, index) {
         if (el.classList.contains('reveal')) return;
@@ -45,6 +57,18 @@
     }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
     targets.forEach(function (el) { io.observe(el); });
   }
+
+  document.querySelectorAll('.home-why-cards').forEach(function (group) {
+    var cards = group.querySelectorAll('.home-why-card');
+    cards.forEach(function (card) {
+      card.addEventListener('toggle', function () {
+        if (!card.open) return;
+        cards.forEach(function (other) {
+          if (other !== card) other.open = false;
+        });
+      });
+    });
+  });
 
   document.querySelectorAll('.faq-list, .contact-faq-list').forEach(function (group) {
     var items = group.querySelectorAll('details');
